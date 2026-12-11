@@ -167,10 +167,9 @@ around it.
 
 ## What you need to run it
 
-A ZTI Core plane. ZTI Core is complete and in early access. Every install
-includes a free 30-day trial with full functionality, and individual use is
-free on the honor system. Organizations license it per year; pricing is
-announced at launch. Start at
+A ZTI Core plane. ZTI Core is in early access by waitlist: the next release
+ships with signed receipts, and trials and free individual keys open with it.
+Organizations will license it per year; pricing is announced at launch. Start at
 [licensing@zerotrustintelligence.io](mailto:licensing@zerotrustintelligence.io)
 or [zerotrustintelligence.io](https://zerotrustintelligence.io).
 
